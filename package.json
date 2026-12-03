@@ -22,5 +22,9 @@
   ],
   "author": "ProfessionalFlare",
   "license": "MIT",
-  "homepage": "https://docs.proflare.dev/npm/sigv4-lite/"
+  "homepage": "https://docs.proflare.dev/npm/sigv4-lite/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/darkflareplays8/sigv4-lite.git"
+  }
 }
