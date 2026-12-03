@@ -1,0 +1,26 @@
+{
+  "name": "sigv4-lite",
+  "version": "1.0.3",
+  "description": "Minimal AWS SigV4 signer for runtimes without Node's crypto module",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src"
+  ],
+  "keywords": [
+    "sigv4",
+    "aws4",
+    "s3",
+    "cloudflare-workers",
+    "deno",
+    "bun",
+    "b2",
+    "r2"
+  ],
+  "author": "ProfessionalFlare",
+  "license": "MIT",
+  "homepage": "https://docs.proflare.dev/npm/sigv4-lite/"
+}
