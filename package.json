@@ -1,6 +1,6 @@
 {
   "name": "sigv4-lite",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Minimal AWS SigV4 signer for runtimes without Node's crypto module",
   "type": "module",
   "main": "src/index.js",
